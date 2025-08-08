@@ -1,0 +1,2 @@
+Log_name	File_size
+binlog20002.002655	118738441

@@ -1,0 +1,17 @@
+test_time=$[10800]       # total seconds to test
+                                # why adds 800*3?
+                                # it is because we expect to sleep 10 minutes
+                                # every time an oltp test ends
+                                # there are altogether 3 tests
+                                # thus sleeping 3*600 seconds 
+                                # the additional 200 seconds is to more 
+                                # clearly seperate between tests
+interval=20                  # how many seconds to sleep each loop
+                             # in order to test average IO utility
+                             # interval must greater than 4 seconds
+							 
+
+res_fname="overhead.log"      # file to store results
+
+process_name="mysqld"		# process to monitor
+disk_name="nvme3n1"				# disk to monitor

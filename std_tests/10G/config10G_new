@@ -1,0 +1,19 @@
+DB_DRIVER="mysql"
+DB_HOST="test.alex.idc.spider.db."
+DB_PORT=25000
+DB_USER="mysql"
+DB_PASSWORD="mysql"
+DB_NAME="small_table"
+DB_ENGINE="innodb"
+DB_RAND="uniform"           # random type: including uniform/gaussian/special distribution
+TABLE_NUMS=10               # number of tables, must greater than 0
+TABLE_SIZE=26214400         # number of rows per table, 10G
+
+MAX_REQUEST_NUM=0           # request limitation, 0 means unlimited (deprecated in 1.0)
+SELECT_TEST_TIME=300        # test time of selects
+UPDATE_TEST_TIME=1200       # test time of updates
+SUM_RANGES=0
+REPORT_INTERVAL=20          # number of seconds per report
+PERCENTILE_NUM=99           # drop (1 - PERTENTILE_NUM) longest queries             
+
+threads_num_array=(1 50 100 200 500 1000 2000) # threads array for iteration
